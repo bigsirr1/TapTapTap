@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Status-Alpha-orange?style=for-the-badge" />
 </p>
 
-<h1 align="center">NEXTVM</h1>
+<h1 align="center">TapTap</h1>
 <h3 align="center">Next-Generation Android Virtual Environment Engine</h3>
 
 <p align="center">
